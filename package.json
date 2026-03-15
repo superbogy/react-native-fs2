@@ -1,5 +1,5 @@
 {
-  "name": "react-native-fs2",
+  "name": "react-native-fsx",
   "version": "3.3.4",
   "description": "Native filesystem access for react-native",
   "main": "lib/commonjs/index",
