@@ -1,5 +1,5 @@
 {
-  "name": "react-native-fsx",
+  "name": "@superbogy/react-native-fs2",
   "version": "3.3.5",
   "description": "Native filesystem access for react-native",
   "main": "lib/commonjs/index",
@@ -36,7 +36,7 @@
   },
   "repository": {
     "type": "git",
-    "url": "git@github.com:sourcetoad/react-native-fs2.git"
+    "url": "git@github.com:superbogy/react-native-fs2.git"
   },
   "keywords": [
     "react-native",
